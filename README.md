@@ -47,9 +47,9 @@ architecture decisions, repository checks, and Git publishing. Each skill
 packages instructions and supporting tools with explicit verification and
 permission boundaries.
 
-[![Personal Agent Skills collection: ten independent workflows grouped into planning and research, building and verification, and Git workflows. Each package contains SKILL.md and optional supporting files for use by Codex or Claude Code. Repository checks cover structure, behavioral contracts, tests, types, and lint.](assets/personal-agent-skills-map.svg)](assets/personal-agent-skills-map.svg)
+[![Personal Agent Skills collection: nine selected workflows grouped into planning and research, building and verification, and Git workflows. Each package contains SKILL.md and optional supporting files for use by Codex or Claude Code. Repository checks cover structure, behavioral contracts, tests, types, and lint.](assets/selected-agent-skills.svg)](assets/selected-agent-skills.svg)
 
-[**View the full-size skills map ↗**](assets/personal-agent-skills-map.svg)
+[**View the full-size skills map ↗**](assets/selected-agent-skills.svg)
 
 [**Browse the skill catalog**](https://lilabrooks.github.io/lila-agent-skills/) · [Skill inventory](https://github.com/lilabrooks/lila-agent-skills#skill-inventory) · [Repository](https://github.com/lilabrooks/lila-agent-skills)
 
@@ -83,8 +83,17 @@ evidence for the assessment.
 
 ## Other work
 
-- [**CliSpecForge**](https://github.com/lilabrooks/clispecforge): a compact Python reference implementation that turns a Markdown CLI spec into files that can be inspected before guarded writes.
-- [**Compact Theme**](https://github.com/lilabrooks/compact-theme): a framework-free HTML, CSS, and JavaScript theme used across my GitHub Pages sites.
+### [Claude Code Monitor](https://github.com/lilabrooks/claude-code-monitor)
+
+This local CLI turns Claude Code session logs into a dashboard of token usage
+and estimated cost by task. For flagged tasks, you can see what the same usage
+would cost on a different model.
+
+[**Try the interactive demo**](https://lilabrooks.github.io/claude-code-monitor/) · [Repository](https://github.com/lilabrooks/claude-code-monitor)
+
+---
+
+[**Compact Theme**](https://github.com/lilabrooks/compact-theme) is a framework-free HTML, CSS, and JavaScript theme used across my GitHub Pages sites.
 
 ## Engineering focus
 
