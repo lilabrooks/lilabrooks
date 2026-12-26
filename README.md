@@ -5,7 +5,7 @@
 **Engineering leadership · Cloud platforms · Applied AI**
 
 [AWS Public Change Alerting](#aws-public-change-alerting) · [my-local-platform](#my-local-platform) · [Personal Agent Skills](#personal-agent-skills) · [BreedFrame](#breedframe)<br>
-[Technical expertise](#technical-expertise) · [Claude Code Monitor](#claude-code-monitor) · [Compact Theme](#compact-theme)
+[Technical expertise](#technical-expertise) · [Claude Code Monitor](#claude-code-monitor) · [Repo Pulse](#repo-pulse)
 
 </div>
 
@@ -104,13 +104,13 @@ For flagged tasks, compare the cost of the same token usage across models.
 
 [**Try the interactive demo**](https://lilabrooks.github.io/claude-code-monitor/) · [Repository](https://github.com/lilabrooks/claude-code-monitor)
 
-### [Compact Theme](https://github.com/lilabrooks/compact-theme)
+### [Repo Pulse](https://github.com/lilabrooks/repo-pulse)
 
-I use this lightweight HTML, CSS, and JavaScript theme for technical documentation
-and project websites. It includes responsive navigation, light and dark modes,
-and readable code examples. It runs without a framework or build step.
+Repo Pulse is a local dashboard built with Python and FastAPI. Paste a public
+GitHub repository URL to see when someone last pushed code, how many issues
+and pull requests are open, and when the latest release shipped.
 
-[**View the live showcase**](https://lilabrooks.github.io/compact-theme/) · [Repository](https://github.com/lilabrooks/compact-theme)
+[**View the sample dashboard**](https://github.com/lilabrooks/repo-pulse/blob/main/docs/images/dashboard.jpg) · [Quickstart](https://github.com/lilabrooks/repo-pulse#quickstart) · [Repository](https://github.com/lilabrooks/repo-pulse)
 
 ---
 
