@@ -99,17 +99,20 @@ would cost on a different model.
 
 [**Compact Theme**](https://github.com/lilabrooks/compact-theme) is a framework-free HTML, CSS, and JavaScript theme used across my GitHub Pages sites.
 
-## Engineering focus
+## Technical expertise
 
-- **Platforms and distributed services:** building a shared local platform for
-  multiple applications, with clear service boundaries, observability, and
-  controlled AWS validation.
-- **Agent-assisted development:** creating reusable workflows for planning,
-  architecture decisions, repository checks, and publishing, with explicit
-  permissions and changes checked against specifications and tests.
-- **Local AI and vision models:** exploring model behavior through small
-  applications, visible tool execution, and measured results that document
-  usefulness and limitations.
+- **Platform engineering.** I test distributed services with Docker Compose
+  and Kubernetes in [my-local-platform](#my-local-platform). I use Argo CD for
+  GitOps and OpenTelemetry for distributed tracing.
+- **Event-driven systems.** [AWS Public Change Alerting](#aws-public-change-alerting)
+  uses AWS Lambda, DynamoDB, and SQS to route relevant announcements to Slack.
+  I manage the infrastructure with Terraform.
+- **AI developer tools.** I write [reusable workflows](#personal-agent-skills)
+  for Codex and Claude Code. I built [Claude Code Monitor](#claude-code-monitor)
+  to track token usage and estimate costs by task.
+- **Computer vision and local AI.** In [BreedFrame](#breedframe), I used Qwen3
+  through Ollama to choose tools and a Vision Transformer in PyTorch to rank
+  visual matches for dog photos.
 
 <details>
 <summary>Earlier experiments</summary>
