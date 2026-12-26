@@ -89,6 +89,10 @@ This local CLI turns Claude Code session logs into a dashboard of token usage
 and estimated cost by task. For flagged tasks, you can see what the same usage
 would cost on a different model.
 
+<a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-dashboard.png">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-dashboard.png" width="70%" alt="Claude Code Monitor demo dashboard showing estimated cost, potential savings, monthly spending, and token usage.">
+</a>
+
 [**Try the interactive demo**](https://lilabrooks.github.io/claude-code-monitor/) · [Repository](https://github.com/lilabrooks/claude-code-monitor)
 
 ---
