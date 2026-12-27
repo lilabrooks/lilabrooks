@@ -106,11 +106,18 @@ For flagged tasks, compare the cost of the same token usage across models.
 
 ### [Repo Pulse](https://github.com/lilabrooks/repo-pulse)
 
-Repo Pulse is a local dashboard built with Python and FastAPI. Paste a public
-GitHub repository URL to see when someone last pushed code, how many issues
-and pull requests are open, and when the latest release shipped.
+Before adopting a dependency, check its public GitHub repository for recent
+activity. This local Python and FastAPI dashboard shows recent commits, open
+issues and pull requests, and the latest release. It flags rejected tokens and
+missing permissions, and shows when to retry after a rate limit.
 
-[**View the sample dashboard**](https://github.com/lilabrooks/repo-pulse/blob/main/docs/images/dashboard.jpg) · [Quickstart](https://github.com/lilabrooks/repo-pulse#quickstart) · [Repository](https://github.com/lilabrooks/repo-pulse)
+<a href="https://github.com/lilabrooks/repo-pulse/blob/main/docs/images/dashboard.jpg">
+  <img src="https://raw.githubusercontent.com/lilabrooks/repo-pulse/main/docs/images/dashboard.jpg" width="400" alt="Repo Pulse marks a sample repository active after a push two days ago. The dashboard shows 47 recent commits, 31 open issues, and 8 open pull requests.">
+</a>
+
+*Sample dashboard with simulated GitHub data.*
+
+[**Run Repo Pulse locally**](https://github.com/lilabrooks/repo-pulse#quickstart) · [How activity is measured](https://github.com/lilabrooks/repo-pulse#activity-verdicts) · [Error recovery](https://github.com/lilabrooks/repo-pulse#error-recovery) · [Repository](https://github.com/lilabrooks/repo-pulse)
 
 ---
 
