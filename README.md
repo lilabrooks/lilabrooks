@@ -94,30 +94,48 @@ Beagle photo by [sannse](https://commons.wikimedia.org/wiki/File:Beagle_600.jpg)
 
 ### [Claude Code Monitor](https://github.com/lilabrooks/claude-code-monitor)
 
-See which Claude Code tasks use the most tokens. This local CLI turns session
-logs into an interactive dashboard of estimated spending and cache usage.
-For flagged tasks, compare the cost of the same token usage across models.
+Compare token usage across projects and trace a costly Claude Code task down
+to individual calls. This Python CLI turns local transcripts into a searchable
+HTML dashboard that works offline. For flagged tasks, compare estimated API
+costs across models while holding token and cache usage constant.
 
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-dashboard.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-dashboard.png" width="70%" alt="Claude Code Monitor demo dashboard showing estimated cost, potential savings, monthly spending, and token usage.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-dashboard.png" width="70%" alt="Claude Code Monitor shows 17 tasks and 316 calls. Cache writes account for $440.46 of the $495.14 estimated API cost.">
 </a>
 
-[**Try the interactive demo**](https://lilabrooks.github.io/claude-code-monitor/) · [Repository](https://github.com/lilabrooks/claude-code-monitor)
+*In the synthetic orchard demo, one task accounts for 72 calls and $179.23 in estimated API costs.*
+
+[**Try the interactive demo**](https://lilabrooks.github.io/claude-code-monitor/) · [Investigate a task](https://github.com/lilabrooks/claude-code-monitor#investigate-a-task) · [Use your own sessions](https://github.com/lilabrooks/claude-code-monitor#use-your-own-sessions) · [Repository](https://github.com/lilabrooks/claude-code-monitor)
+
+<details>
+<summary>View the task breakdown and project picker</summary>
+
+<a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-review-queue-detail.png">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-review-queue-detail.png" width="42%" alt="The frost alarm task cost an estimated $179.23 at Opus 4.1 rates. The same usage would cost $23.57 at Sonnet 5.5 rates.">
+</a>
+<a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-projects.png">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-projects.png" width="46%" alt="In a separate sample, the project picker selects the dev directory in atlas and the plugin repository for comparison.">
+</a>
+
+</details>
 
 ### [Repo Pulse](https://github.com/lilabrooks/repo-pulse)
 
-Before adopting a dependency, check its public GitHub repository for recent
-activity. This local Python and FastAPI dashboard shows recent commits, open
-issues and pull requests, and the latest release. It flags rejected tokens and
-missing permissions, and shows when to retry after a rate limit.
+Before adopting a dependency, check how long maintainers take to merge pull
+requests and close issues. Repo Pulse also shows recent commits and release
+frequency for public GitHub repositories. The dashboard runs locally with
+Python and FastAPI.
+
+If a lookup fails, Repo Pulse walks you through token and permission checks
+or shows when to retry after a rate limit or outage.
 
 <a href="https://github.com/lilabrooks/repo-pulse/blob/main/docs/images/dashboard.jpg">
-  <img src="https://raw.githubusercontent.com/lilabrooks/repo-pulse/main/docs/images/dashboard.jpg" width="400" alt="Repo Pulse marks a sample repository active after a push two days ago. The dashboard shows 47 recent commits, 31 open issues, and 8 open pull requests.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/repo-pulse/main/docs/images/dashboard.jpg" width="70%" alt="Repo Pulse shows 80 commits across 21 active days, a median pull request merge time of 2.5 days, and a release 12 days ago.">
 </a>
 
 *Sample dashboard with simulated GitHub data.*
 
-[**Run Repo Pulse locally**](https://github.com/lilabrooks/repo-pulse#quickstart) · [How activity is measured](https://github.com/lilabrooks/repo-pulse#activity-verdicts) · [Error recovery](https://github.com/lilabrooks/repo-pulse#error-recovery) · [Repository](https://github.com/lilabrooks/repo-pulse)
+[**Run Repo Pulse locally**](https://github.com/lilabrooks/repo-pulse#quickstart) · [Maintenance metrics](https://github.com/lilabrooks/repo-pulse#maintenance) · [Error recovery](https://github.com/lilabrooks/repo-pulse#error-recovery) · [Repository](https://github.com/lilabrooks/repo-pulse)
 
 ---
 
