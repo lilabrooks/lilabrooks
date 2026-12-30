@@ -31,9 +31,10 @@ and test results along the way.
 
 ### [AWS Public Change Alerting](https://github.com/lilabrooks/aws-public-change-feed)
 
-This service helps teams spot AWS announcements that may affect their
-applications. It checks public AWS feeds against a service catalog and risk
-rules, then sends matches to the right Slack channels for review.
+Get Slack alerts when AWS announces a change that could affect your
+applications, such as the end of support for a Lambda runtime. The service
+checks public AWS feeds against your service catalog and risk rules, then
+sends matches to the right channel for review.
 
 https://github.com/user-attachments/assets/53e15d89-b7b0-4a27-9309-61e485f4c0eb
 
@@ -41,9 +42,10 @@ https://github.com/user-attachments/assets/53e15d89-b7b0-4a27-9309-61e485f4c0eb
 
 ### [my-local-platform](https://github.com/lilabrooks/my-local-platform)
 
-I built this platform to test distributed services on a laptop before deploying
-to AWS. Relay, a webhook delivery service, shows how the pieces fit together.
-It records events in PostgreSQL, publishes them to Kafka, and retries failed deliveries.
+I built this platform so you can develop and test distributed services on
+your laptop without an AWS account. Relay, the sample webhook service,
+records events in PostgreSQL, publishes them to Kafka, and retries failed
+deliveries.
 
 <a href="https://github.com/lilabrooks/my-local-platform/blob/main/docs/diagrams/local-platform.svg">
   <img src="https://raw.githubusercontent.com/lilabrooks/my-local-platform/main/docs/diagrams/local-platform.svg" width="85%" alt="Local platform architecture showing Docker Compose services, Kubernetes workloads, Argo CD, KEDA, and observability tools.">
@@ -55,10 +57,11 @@ It records events in PostgreSQL, publishes them to Kafka, and retries failed del
 
 ### [Personal Agent Skills](https://github.com/lilabrooks/lila-agent-skills)
 
-These reusable skills help developers plan projects, record architecture
-decisions, review repositories, and publish code with Claude Code and OpenAI
-Codex. Each skill explains what the agent can do, when it needs approval,
-and how to verify its work.
+Reuse the same workflows in Claude Code and OpenAI Codex without spelling
+out the steps in every session. Choose a skill to plan a project, record an
+architecture decision, review a repository, or publish code. The publishing
+skill tells the agent to check what’s going into a commit and leave
+unrelated edits alone.
 
 <a href="assets/selected-agent-skills.svg">
   <img src="assets/selected-agent-skills.svg" width="80%" alt="Nine skills for planning and research, building and verification, and Git workflows. Each package includes a SKILL.md file and optional supporting files.">
@@ -68,9 +71,10 @@ and how to verify its work.
 
 ### [BreedFrame](https://github.com/lilabrooks/breedframe)
 
-I built BreedFrame to test whether a local AI agent could identify dog breeds
-from photos. Scout uses Qwen3 to choose tools and a Vision Transformer to rank
-possible matches. The app shows each step and the evidence behind it.
+BreedFrame shows how a local AI agent investigates a dog’s breed from a
+photo and why even the top match can be inconclusive. You can follow each
+step as Scout uses Qwen3 to choose tools and a Vision Transformer to rank
+possible matches.
 
 <a href="https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/scout-working.png">
   <img src="https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/screenshots/scout-working.png" width="90%" alt="Scout analyzing a beagle photo in BreedFrame. The activity panel shows the tools Scout chose and the evidence they returned.">
@@ -130,9 +134,10 @@ can send aggregate usage data to Claude CLI or Amazon Bedrock.
 
 ### [Repo Pulse](https://github.com/lilabrooks/repo-pulse)
 
-Before you adopt a dependency, check its public GitHub repository for release
-frequency, issue closure times and contributor activity. Repo Pulse shows
-how bots can skew the median time to merge a pull request.
+Before you adopt a dependency, check how actively its public GitHub project
+is maintained. Compare release frequency, issue closure times, and
+contributor activity. Repo Pulse also shows how bots can skew the median
+time to merge a pull request.
 
 The Python and FastAPI dashboard runs locally without a GitHub token.
 If a lookup fails, it walks you through token and permission checks or
@@ -166,9 +171,12 @@ Maintainers marked 1 as completed, 1 as a duplicate and 1 as not planned.
 <details>
 <summary>Earlier experiments</summary>
 
-I archived [Claude OKF repo kit](https://github.com/lilabrooks/claude-okf-repo-kit)
-after testing ways to share repository guidance across coding agents.
-I'm retiring [spec-drift](https://github.com/lilabrooks/spec-drift), an experiment
-in detecting when code diverges from specifications and architecture decisions.
+I built [Claude OKF repo kit](https://github.com/lilabrooks/claude-okf-repo-kit)
+to help Claude Code find the specs and architecture decisions behind the
+code it edits. I’ve since archived the kit.
+
+[spec-drift](https://github.com/lilabrooks/spec-drift) flags code changes
+that conflict with a spec or architecture decision and cites the relevant
+lines in both the code and the document. I’m retiring this project.
 
 </details>
