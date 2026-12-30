@@ -59,9 +59,10 @@ deliveries.
 
 Reuse the same workflows in Claude Code and OpenAI Codex without spelling
 out the steps in every session. Choose a skill to plan a project, record an
-architecture decision, review a repository, or publish code. The publishing
-skill tells the agent to check what’s going into a commit and leave
-unrelated edits alone.
+architecture decision, test real interfaces with simulated first-time
+users, review a repository, or publish code. The publishing skill tells
+the agent to check what’s going into a commit and leave unrelated edits
+alone.
 
 <a href="assets/selected-agent-skills.svg">
   <img src="assets/selected-agent-skills.svg" width="80%" alt="Nine skills for planning and research, building and verification, and Git workflows. Each package includes a SKILL.md file and optional supporting files.">
