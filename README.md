@@ -23,6 +23,7 @@ and test results along the way.
 | [Platform engineering](#my-local-platform) | Kubernetes, Docker Compose, Argo CD, GitOps, KEDA |
 | [Distributed systems](#my-local-platform) | Kafka, RabbitMQ, PostgreSQL, event-driven architecture |
 | [Observability](#my-local-platform) | OpenTelemetry, Grafana, distributed tracing |
+| [Developer tools](#developer-tools) | [Python CLIs](#claude-code-monitor), FastAPI, JavaScript, [GitHub API](#repo-pulse) |
 | [AI-assisted development](#personal-agent-skills) | Claude Code, OpenAI Codex, agent skills, [token cost analysis](#claude-code-monitor) |
 | [Applied AI](#breedframe) | Ollama, Qwen3, PyTorch, computer vision, Vision Transformers |
 
@@ -94,48 +95,71 @@ Beagle photo by [sannse](https://commons.wikimedia.org/wiki/File:Beagle_600.jpg)
 
 ### [Claude Code Monitor](https://github.com/lilabrooks/claude-code-monitor)
 
-Compare token usage across projects and trace a costly Claude Code task down
+Compare token and cache usage across Claude Code projects or trace a task
 to individual calls. This Python CLI turns local transcripts into a searchable
-HTML dashboard that works offline. For flagged tasks, compare estimated API
-costs across models while holding token and cache usage constant.
+offline dashboard. It flags tasks where switching models or lowering
+reasoning effort could reduce API costs.
+
+Run it from source for a [local summary](https://github.com/lilabrooks/claude-code-monitor#read-the-overview-summary)
+that suggests which task to review first. For an optional AI summary, you
+can send aggregate usage data to Claude CLI or Amazon Bedrock.
 
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-dashboard.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-dashboard.png" width="70%" alt="Claude Code Monitor shows 17 tasks and 316 calls. Cache writes account for $440.46 of the $495.14 estimated API cost.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-dashboard.png" width="70%" alt="The orchard dashboard shows $495.14 in estimated API costs and $385.05 in potential savings. The local summary recommends reviewing Task 1 first.">
 </a>
 
-*In the synthetic orchard demo, one task accounts for 72 calls and $179.23 in estimated API costs.*
+*In the synthetic orchard demo, switching models could cut the frost alarm task’s estimated API cost by $155.66 at the same token and cache usage.*
 
 [**Try the interactive demo**](https://lilabrooks.github.io/claude-code-monitor/) · [Investigate a task](https://github.com/lilabrooks/claude-code-monitor#investigate-a-task) · [Use your own sessions](https://github.com/lilabrooks/claude-code-monitor#use-your-own-sessions) · [Repository](https://github.com/lilabrooks/claude-code-monitor)
 
 <details>
-<summary>View the task breakdown and project picker</summary>
+<summary>View the task comparison, project picker and sample AI summary</summary>
 
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-review-queue-detail.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-review-queue-detail.png" width="42%" alt="The frost alarm task cost an estimated $179.23 at Opus 4.1 rates. The same usage would cost $23.57 at Sonnet 5.5 rates.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-review-queue-detail.png" width="44%" alt="The frost alarm task’s 72 calls cost an estimated $179.23 at Opus 4.1 rates and $23.57 at Sonnet 5.5 rates.">
 </a>
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-projects.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-projects.png" width="46%" alt="In a separate sample, the project picker selects the dev directory in atlas and the plugin repository for comparison.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-projects.png" width="44%" alt="In a separate example, the project picker shows atlas and plugin selected across 7 directories.">
+</a>
+
+<a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-ai-summary.png">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-ai-summary.png" width="89%" alt="The sample AI summary attributes 49% of February’s tokens to exploration. The dashboard recommends reviewing Task 16 for $97.72 in potential API savings.">
 </a>
 
 </details>
 
 ### [Repo Pulse](https://github.com/lilabrooks/repo-pulse)
 
-Before adopting a dependency, check how long maintainers take to merge pull
-requests and close issues. Repo Pulse also shows recent commits and release
-frequency for public GitHub repositories. The dashboard runs locally with
-Python and FastAPI.
+Before you adopt a dependency, check its public GitHub repository for release
+frequency, issue closure times and contributor activity. Repo Pulse shows
+how bots can skew the median time to merge a pull request.
 
-If a lookup fails, Repo Pulse walks you through token and permission checks
-or shows when to retry after a rate limit or outage.
+The Python and FastAPI dashboard runs locally without a GitHub token.
+If a lookup fails, it walks you through token and permission checks or
+shows when to retry after a rate limit or outage.
 
 <a href="https://github.com/lilabrooks/repo-pulse/blob/main/docs/images/dashboard.jpg">
-  <img src="https://raw.githubusercontent.com/lilabrooks/repo-pulse/main/docs/images/dashboard.jpg" width="70%" alt="Repo Pulse shows 80 commits across 21 active days, a median pull request merge time of 2.5 days, and a release 12 days ago.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lilabrooks/repo-pulse/main/docs/images/dashboard-dark.jpg">
+    <img src="https://raw.githubusercontent.com/lilabrooks/repo-pulse/main/docs/images/dashboard.jpg" width="70%" alt="Bots opened 40 of 50 closed pull requests. Of the 43 that merged, 3 came from user accounts.">
+  </picture>
 </a>
 
-*Sample dashboard with simulated GitHub data.*
+*In this simulated example, the median time to merge was 10 minutes overall and 20 days for pull requests opened by user accounts.*
 
-[**Run Repo Pulse locally**](https://github.com/lilabrooks/repo-pulse#quickstart) · [Maintenance metrics](https://github.com/lilabrooks/repo-pulse#maintenance) · [Error recovery](https://github.com/lilabrooks/repo-pulse#error-recovery) · [Repository](https://github.com/lilabrooks/repo-pulse)
+[**Run Repo Pulse locally**](https://github.com/lilabrooks/repo-pulse#quickstart) · [How merge times are calculated](https://github.com/lilabrooks/repo-pulse#pull-request-merge-times) · [Error recovery](https://github.com/lilabrooks/repo-pulse#error-recovery) · [Repository](https://github.com/lilabrooks/repo-pulse)
+
+<details>
+<summary>View release frequency and issue closure reasons</summary>
+
+In another simulated project, [3 of 4 issues closed within a week](https://github.com/lilabrooks/repo-pulse#explore-maintenance-details).
+Maintainers marked 1 as completed, 1 as a duplicate and 1 as not planned.
+
+<a href="https://github.com/lilabrooks/repo-pulse/blob/main/docs/images/maintenance.jpg">
+  <img src="https://raw.githubusercontent.com/lilabrooks/repo-pulse/main/docs/images/maintenance.jpg" width="70%" alt="Repo Pulse shows 4 stable releases in the past year with a median interval of 30 days. The median time to close an issue was 6 days.">
+</a>
+
+</details>
 
 ---
 
