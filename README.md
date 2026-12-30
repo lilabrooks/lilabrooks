@@ -57,12 +57,12 @@ deliveries.
 
 ### [Personal Agent Skills](https://github.com/lilabrooks/lila-agent-skills)
 
-Teach Claude Code and OpenAI Codex what questions to ask, how to weigh
-trade-offs, and how to check their work. Choose a skill to plan a project,
-record an architecture decision, test real interfaces with simulated
-first-time users, review a repository, or publish code. The publishing
-skill tells the agent to check what’s going into a commit and leave
-unrelated edits alone.
+Guide Claude Code and OpenAI Codex with the questions you ask, the
+trade-offs you weigh, and the checks you run in your own engineering work.
+Choose a skill to plan a project, record an architecture decision, test
+real interfaces with simulated first-time users, review a repository, or
+publish code. The publishing skill tells the agent to check what’s going
+into a commit and leave unrelated edits alone.
 
 <a href="assets/selected-agent-skills.svg">
   <img src="assets/selected-agent-skills.svg" width="80%" alt="Ten skills for planning, research, development, testing, and Git. The first-use-test skill checks how simulated first-time users interact with a real interface. Each package includes a SKILL.md file and optional supporting files.">
