@@ -57,12 +57,12 @@ deliveries.
 
 ### [Personal Agent Skills](https://github.com/lilabrooks/lila-agent-skills)
 
-Reuse the same workflows in Claude Code and OpenAI Codex without spelling
-out the steps in every session. Choose a skill to plan a project, record an
-architecture decision, test real interfaces with simulated first-time
-users, review a repository, or publish code. The publishing skill tells
-the agent to check what’s going into a commit and leave unrelated edits
-alone.
+Teach Claude Code and OpenAI Codex what questions to ask, how to weigh
+trade-offs, and how to check their work. Choose a skill to plan a project,
+record an architecture decision, test real interfaces with simulated
+first-time users, review a repository, or publish code. The publishing
+skill tells the agent to check what’s going into a commit and leave
+unrelated edits alone.
 
 <a href="assets/selected-agent-skills.svg">
   <img src="assets/selected-agent-skills.svg" width="80%" alt="Ten skills for planning, research, development, testing, and Git. The first-use-test skill checks how simulated first-time users interact with a real interface. Each package includes a SKILL.md file and optional supporting files.">
@@ -72,10 +72,10 @@ alone.
 
 ### [BreedFrame](https://github.com/lilabrooks/breedframe)
 
-Use a dog photo to explore computer vision on an Apple silicon Mac.
-Scout checks for a single dog and a clear view of its face, then compares
-predictions from two local breed classifiers. You can see why Scout
-suggests three possible matches, asks for another angle, or does both.
+Explore and test computer vision models locally on an Apple silicon Mac.
+Use Scout to compare how a Vision Transformer (ViT) and ResNet-50 rank
+breeds in the same dog photo. Try a tighter crop or a different camera
+angle to see how each model’s predictions and scores change.
 
 <a href="https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/scout-matches.png">
   <img src="https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/screenshots/scout-matches.png" width="90%" alt="Scout suggests Beagle, Walker hound, and English foxhound for the whole photo and asks for another view of the dog.">
@@ -83,12 +83,17 @@ suggests three possible matches, asks for another angle, or does both.
 
 Beagle photo from the [Oxford-IIIT Pet Dataset](https://www.robots.ox.ac.uk/~vgg/data/pets/) · [Screenshot credits](https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/README.md#source-photos-and-license) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-*I’m still testing when Scout should suggest breeds. It now makes fewer guesses when a photo is unclear or shows several dogs, but it can miss good matches on clear photos.*
+*I’m testing Scout against an earlier version. On clear photos where both suggested breeds, the new version ranked the correct breed first more often. It also made fewer guesses when a dog was hard to see or several dogs were in the frame.*
 
 [**Run Scout on your Mac**](https://github.com/lilabrooks/breedframe#run-it) · [How I evaluate Scout](https://github.com/lilabrooks/breedframe#measured-results) · [Repository](https://github.com/lilabrooks/breedframe)
 
 <details>
 <summary>View BreedFrame architecture and inference details</summary>
+
+Open **Inspect input & result** in Scout to follow a photo through the
+models. Apple Vision locates dogs and facial features. The two breed
+classifiers run in PyTorch. SigLIP 2 checks for obstructions and
+lookalikes, and RT-DETRv2 looks for a second dog.
 
 [![Scout connects the browser and FastAPI to Qwen3 through Ollama, Apple Vision, four local vision models, and saved cases.](https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/diagrams/breedframe-architecture.svg)](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-architecture.svg)
 
