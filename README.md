@@ -25,7 +25,7 @@ and test results along the way.
 | [Observability](#my-local-platform) | OpenTelemetry, Grafana, distributed tracing |
 | [Developer tools](#developer-tools) | [Python CLIs](#claude-code-monitor), FastAPI, JavaScript, [GitHub API](#repo-pulse) |
 | [AI-assisted development](#personal-agent-skills) | Claude Code, OpenAI Codex, agent skills, [token cost analysis](#claude-code-monitor) |
-| [Applied AI](#breedframe) | Ollama, Qwen3, PyTorch, computer vision, Vision Transformers |
+| [Applied AI](#breedframe) | Computer vision, Apple Vision, PyTorch, Vision Transformers, Qwen3, Ollama |
 
 ## Featured projects
 
@@ -72,25 +72,25 @@ alone.
 
 ### [BreedFrame](https://github.com/lilabrooks/breedframe)
 
-BreedFrame shows how a local AI agent investigates a dog’s breed from a
-photo and why even the top match can be inconclusive. You can follow each
-step as Scout uses Qwen3 to choose tools and a Vision Transformer to rank
-possible matches.
+Use a dog photo to explore computer vision on an Apple silicon Mac.
+Scout checks for a single dog and a clear view of its face, then compares
+predictions from two local breed classifiers. You can see why Scout
+suggests three possible matches, asks for another angle, or does both.
 
-<a href="https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/scout-working.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/screenshots/scout-working.png" width="90%" alt="Scout analyzing a beagle photo in BreedFrame. The activity panel shows the tools Scout chose and the evidence they returned.">
+<a href="https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/scout-matches.png">
+  <img src="https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/screenshots/scout-matches.png" width="90%" alt="Scout suggests Beagle, Walker hound, and English foxhound for the whole photo and asks for another view of the dog.">
 </a>
 
-Beagle photo by [sannse](https://commons.wikimedia.org/wiki/File:Beagle_600.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · [Screenshot and photo credits](https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/README.md#photo-attribution-and-license)
+Beagle photo from the [Oxford-IIIT Pet Dataset](https://www.robots.ox.ac.uk/~vgg/data/pets/) · [Screenshot credits](https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/README.md#source-photos-and-license) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-*Prototype complete. In the 20-photo test, no match met the threshold for reporting a breed, even when the top prediction was correct.*
+*I’m still testing when Scout should suggest breeds. It now makes fewer guesses when a photo is unclear or shows several dogs, but it can miss good matches on clear photos.*
 
-[**Read the findings**](https://github.com/lilabrooks/breedframe/blob/main/docs/findings.md) · [Repository](https://github.com/lilabrooks/breedframe)
+[**Run Scout on your Mac**](https://github.com/lilabrooks/breedframe#run-it) · [How I evaluate Scout](https://github.com/lilabrooks/breedframe#measured-results) · [Repository](https://github.com/lilabrooks/breedframe)
 
 <details>
 <summary>View BreedFrame architecture and inference details</summary>
 
-[![BreedFrame connects a browser and FastAPI to Scout, Qwen3 through Ollama, a separate vision model, and saved cases.](https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/diagrams/breedframe-architecture.svg)](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-architecture.svg)
+[![Scout connects the browser and FastAPI to Qwen3 through Ollama, Apple Vision, four local vision models, and saved cases.](https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/diagrams/breedframe-architecture.svg)](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-architecture.svg)
 
 [View the full-size diagram](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-architecture.svg) · [How the models work together](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-inference.svg)
 
