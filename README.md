@@ -169,14 +169,14 @@ Maintainers marked 1 as completed, 1 as a duplicate and 1 as not planned.
 ---
 
 <details>
-<summary>Earlier experiments</summary>
+<summary>Archived experiments</summary>
 
 I built [Claude OKF repo kit](https://github.com/lilabrooks/claude-okf-repo-kit)
 to help Claude Code find the specs and architecture decisions behind the
-code it edits. I’ve since archived the kit.
+code it edits.
 
-[spec-drift](https://github.com/lilabrooks/spec-drift) flags code changes
-that conflict with a spec or architecture decision and cites the relevant
-lines in both the code and the document. I’m retiring this project.
+[spec-drift](https://github.com/lilabrooks/spec-drift) flagged code changes
+that conflicted with a spec or architecture decision and cited the relevant
+lines in both the code and the document.
 
 </details>
