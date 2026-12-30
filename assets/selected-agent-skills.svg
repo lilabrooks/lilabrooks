@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1010" viewBox="0 0 1200 1010" role="img" aria-labelledby="title desc">
 <title id="title">Personal Agent Skills: collection and package structure</title>
-<desc id="desc">Nine selected skills grouped by purpose: planning and research, building and verification, and Git workflows. A required SKILL.md carries each workflow, with optional references, scripts, assets, and Codex metadata. Selected packages are used by Codex or Claude Code with their own tools and permissions. Repository checks cover package structure, behavioral contracts, tests, types, and lint. Groups describe purposes, not a mandatory execution order.</desc>
+<desc id="desc">Ten selected skills cover planning and research, building and verification, and Git workflows. Under Build &amp; verify, first-use-test checks how simulated first-time users interact with real interfaces. Each package has a required SKILL.md and optional references, scripts, assets, and Codex metadata. Codex and Claude Code supply their own tools and permissions. Repository checks cover package structure, behavioral contracts, tests, types, and lint. The groups organize skills by purpose.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7890a9"/></marker></defs>
 <rect width="1200" height="1010" fill="#ffffff"/>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
 <rect x="28" y="28" width="46" height="40" rx="8" fill="#087f8c" stroke="#087f8c" stroke-width="1.5"/>
 <text x="38" y="56" font-size="22" fill="#ffffff" font-weight="750">AS</text>
 <text x="90" y="58" font-size="34" fill="#182c43" font-weight="700">Personal Agent Skills</text>
-<text x="90" y="89" font-size="21" fill="#53637a" font-weight="400">Reusable workflows for planning, repository work, and Git</text>
+<text x="90" y="89" font-size="21" fill="#53637a" font-weight="400">Reusable workflows for planning, repository work, usability testing, and Git</text>
 <path d="M28 110H1172" fill="none" stroke="#d9e1ea" stroke-width="2"/>
 <text x="28" y="148" font-size="18" fill="#53637a" font-weight="700">01  SELECTED WORKFLOWS</text>
 <text x="764" y="148" font-size="18" fill="#53637a" font-weight="400">Independent packages · choose by task</text>
@@ -37,8 +37,10 @@
 <text x="434" y="352" font-size="15" fill="#53637a" font-weight="400">verify-repository</text>
 <text x="434" y="389" font-size="18" fill="#24344b" font-weight="600">Write and review README files</text>
 <text x="434" y="411" font-size="15" fill="#53637a" font-weight="400">write-repository-readme</text>
+<text x="434" y="448" font-size="18" fill="#24344b" font-weight="600">Test with simulated first-time users</text>
+<text x="434" y="470" font-size="15" fill="#53637a" font-weight="400">first-use-test</text>
 <path d="M434 504H766" fill="none" stroke="#c7d1df" stroke-width="2"/>
-<text x="434" y="533" font-size="17" fill="#087f8c" font-weight="600">Guidance, audits, and READMEs</text>
+<text x="434" y="533" font-size="17" fill="#087f8c" font-weight="600">Docs, audits, and usability tests</text>
 <rect x="804" y="170" width="368" height="386" rx="12" fill="#f5f0ff" stroke="#7656aa" stroke-width="1.5"/>
 <g transform="translate(822 189)" fill="none" stroke="#7656aa" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
 <circle cx="7" cy="6" r="3"/><circle cx="7" cy="28" r="3"/><circle cx="25" cy="6" r="3"/><path d="M7 9v16 M25 9v3c0 7-18 3-18 10"/>

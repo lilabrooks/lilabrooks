@@ -12,13 +12,15 @@ and links to each project's detailed documentation.
   status follow the [project README](https://github.com/lilabrooks/my-local-platform).
   Future services reflect the owner's stated direction on 2026-09-12. The arrows
   indicate use of shared capabilities, not an event-delivery path.
-- [Personal Agent Skills](selected-agent-skills.svg) maps nine selected packages from the
+- [Personal Agent Skills](selected-agent-skills.svg) maps ten selected packages from the
   [skill inventory](https://github.com/lilabrooks/lila-agent-skills#skill-inventory),
   their documented package structure, compatible hosts, and repository checks.
-  The three groups organize the collection by purpose; they are not dependencies
-  or a required sequence. Package support files are optional, and the host supplies
-  its tools and permissions. The map describes documented usage, not a measured
-  guarantee about how a host executes every instruction.
+  The **Build & verify** group includes `first-use-test`, which checks how
+  simulated first-time users interact with real interfaces.
+  The three groups organize skills by purpose without prescribing a sequence.
+  Package support files are optional, and the host supplies its tools and
+  permissions. The map describes documented usage. It makes no guarantees
+  about how a host executes each instruction.
 - [BreedFrame](breedframe.svg) is the earlier simplified profile diagram. The
   profile now embeds the full runtime diagram directly from BreedFrame's README.
   This retained illustration summarizes the default runtime from its
