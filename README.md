@@ -95,10 +95,10 @@ Beagle photo by [sannse](https://commons.wikimedia.org/wiki/File:Beagle_600.jpg)
 
 ### [Claude Code Monitor](https://github.com/lilabrooks/claude-code-monitor)
 
-Compare token and cache usage across Claude Code projects or trace a task
-to individual calls. This Python CLI turns local transcripts into a searchable
-offline dashboard. It flags tasks where switching models or lowering
-reasoning effort could reduce API costs.
+See which Claude Code projects and tasks use the most tokens and where you
+could cut back. This Python CLI turns local transcripts into a searchable
+offline dashboard. It flags tasks where lowering reasoning effort could
+save tokens or switching models could cut API costs.
 
 Run it from source for a [local summary](https://github.com/lilabrooks/claude-code-monitor#read-the-overview-summary)
 that suggests which task to review first. For an optional AI summary, you
