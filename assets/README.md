@@ -1,8 +1,9 @@
 # Profile media
 
 These SVGs are simplified profile illustrations, edited directly as vector
-source. They use the same type, spacing, and light background so their labels
-remain visible in either GitHub theme. The profile supplies text descriptions
+source. They use a light background so their labels
+remain visible in either GitHub theme. The skills map uses a terminal-style
+monospace font. The profile supplies text descriptions
 and links to each project's detailed documentation.
 
 - [my-local-platform](my-local-platform.svg) is the earlier simplified profile

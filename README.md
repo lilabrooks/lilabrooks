@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lila Brooks
+# `Lila Brooks`
 
 **Engineering leadership · Cloud platforms · Applied AI**
 
@@ -15,7 +15,7 @@ My projects explore how teams can test services locally, manage changes in AWS,
 and use AI coding agents effectively. I document the design decisions, trade-offs,
 and test results along the way.
 
-## Technical expertise
+## `Technical expertise`
 
 | Area | Technologies and practices |
 | --- | --- |
@@ -27,9 +27,9 @@ and test results along the way.
 | [AI-assisted development](#personal-agent-skills) | Claude Code, OpenAI Codex, agent skills, [token cost analysis](#claude-code-monitor) |
 | [Applied AI](#breedframe) | Computer vision, Apple Vision, PyTorch, Vision Transformers, Qwen3, Ollama |
 
-## Featured projects
+## `Featured projects`
 
-### [AWS Public Change Alerting](https://github.com/lilabrooks/aws-public-change-feed)
+### [`AWS Public Change Alerting`](https://github.com/lilabrooks/aws-public-change-feed)
 
 Get Slack alerts when AWS announces a change that could affect your
 applications, such as the end of support for a Lambda runtime. The service
@@ -40,7 +40,7 @@ https://github.com/user-attachments/assets/53e15d89-b7b0-4a27-9309-61e485f4c0eb
 
 [**Watch the walkthrough with captions**](https://lilabrooks.github.io/aws-public-change-feed/#mvp-demo) · [View the architecture](https://lilabrooks.github.io/aws-public-change-feed/#flow) · [Repository](https://github.com/lilabrooks/aws-public-change-feed)
 
-### [my-local-platform](https://github.com/lilabrooks/my-local-platform)
+### [`my-local-platform`](https://github.com/lilabrooks/my-local-platform)
 
 I built this platform so you can develop and test distributed services on
 your laptop without an AWS account. Relay, the sample webhook service,
@@ -55,7 +55,7 @@ deliveries.
 
 [**Explore the platform**](https://github.com/lilabrooks/my-local-platform#what-runs-here) · [View the full-size diagram](https://github.com/lilabrooks/my-local-platform/blob/main/docs/diagrams/local-platform.svg) · [How Relay works](https://github.com/lilabrooks/my-local-platform#relay) · [Repository](https://github.com/lilabrooks/my-local-platform)
 
-### [Personal Agent Skills](https://github.com/lilabrooks/lila-agent-skills)
+### [`Personal Agent Skills`](https://github.com/lilabrooks/lila-agent-skills)
 
 Guide Claude Code and OpenAI Codex with the questions you ask, the
 trade-offs you weigh, and the checks you run in your own engineering work.
@@ -70,7 +70,7 @@ into a commit and leave unrelated edits alone.
 
 [**Browse the skill catalog**](https://lilabrooks.github.io/lila-agent-skills/) · [View the full-size skills map](assets/selected-agent-skills.svg) · [Repository](https://github.com/lilabrooks/lila-agent-skills)
 
-### [BreedFrame](https://github.com/lilabrooks/breedframe)
+### [`BreedFrame`](https://github.com/lilabrooks/breedframe)
 
 Explore and test computer vision models locally on an Apple silicon Mac.
 Use Scout to compare how a Vision Transformer (ViT) and ResNet-50 rank
@@ -101,9 +101,9 @@ lookalikes, and RT-DETRv2 looks for a second dog.
 
 </details>
 
-## Developer tools
+## `Developer tools`
 
-### [Claude Code Monitor](https://github.com/lilabrooks/claude-code-monitor)
+### [`Claude Code Monitor`](https://github.com/lilabrooks/claude-code-monitor)
 
 See which Claude Code projects and tasks use the most tokens and where you
 could cut back. This Python CLI turns local transcripts into a searchable
@@ -138,7 +138,7 @@ can send aggregate usage data to Claude CLI or Amazon Bedrock.
 
 </details>
 
-### [Repo Pulse](https://github.com/lilabrooks/repo-pulse)
+### [`Repo Pulse`](https://github.com/lilabrooks/repo-pulse)
 
 Before you adopt a dependency, check how actively its public GitHub project
 is maintained. Compare release frequency, issue closure times, and
