@@ -36,7 +36,7 @@ applications, such as the end of support for a Lambda runtime. The service
 checks public AWS feeds against your service catalog and risk rules, then
 sends matches to the right channel for review.
 
-https://github.com/user-attachments/assets/53e15d89-b7b0-4a27-9309-61e485f4c0eb
+[![Watch the AWS Public Change Alerting walkthrough with captions (5 minutes, 9 seconds)](assets/aws-walkthrough.png)](https://lilabrooks.github.io/aws-public-change-feed/#mvp-demo)
 
 [**Watch the walkthrough with captions**](https://lilabrooks.github.io/aws-public-change-feed/#mvp-demo) · [View the architecture](https://lilabrooks.github.io/aws-public-change-feed/#flow) · [Repository](https://github.com/lilabrooks/aws-public-change-feed)
 

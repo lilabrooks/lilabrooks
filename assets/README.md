@@ -36,14 +36,10 @@ profile descriptions consistent when a project's architecture or status changes.
 
 ## AWS walkthrough
 
-The profile player uses a [GitHub video attachment](https://github.com/user-attachments/assets/53e15d89-b7b0-4a27-9309-61e485f4c0eb)
-uploaded from the AWS repository's [v4 web rendition](https://github.com/lilabrooks/aws-public-change-feed/blob/main/site/media/walkthrough-v4/README.md)
-on 2026-09-12. The 720p file is unchanged; its SHA-256 matches the repository's
-[published manifest](https://github.com/lilabrooks/aws-public-change-feed/blob/main/site/media/walkthrough-v4/SHA256SUMS):
+The profile links [the thumbnail](aws-walkthrough.png) to the
+[captioned walkthrough](https://lilabrooks.github.io/aws-public-change-feed/#mvp-demo).
+The image is based on the [v4 poster](https://github.com/lilabrooks/aws-public-change-feed/blob/main/site/media/walkthrough-v4/poster.png).
+It gives mobile readers a preview before they open the player.
 
-```text
-6afca51c306c4fac544b7848504048e83ede4b08c492fb181ecba12db5635194
-```
-
-When the video changes, upload the new rendition and replace the attachment URL
-in the profile README. The walkthrough page owns the captions and downloads.
+When the walkthrough changes, check the destination, the duration on the
+thumbnail and the alt text in the profile README.
