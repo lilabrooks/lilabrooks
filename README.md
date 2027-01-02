@@ -67,7 +67,7 @@ Before a push, the publishing skill flags suspicious filenames like `.env`
 in outgoing commits, even if a later commit deleted the file.
 
 <a href="assets/selected-agent-skills.svg">
-  <img src="assets/selected-agent-skills.svg" width="80%" alt="Ten skills for planning, research, development, testing, and Git. The first-use-test skill checks how simulated first-time users interact with a real interface. Each package includes a SKILL.md file and optional supporting files.">
+  <img src="assets/selected-agent-skills.svg" width="80%" alt="Twelve skills grouped by task, including defining MVP completion criteria, testing interfaces with simulated first-time users, and planning stacked pull requests. Each package includes a SKILL.md file and optional supporting files.">
 </a>
 
 [**Browse the skill catalog**](https://lilabrooks.github.io/lila-agent-skills/) · [View the full-size skills map](assets/selected-agent-skills.svg) · [Repository](https://github.com/lilabrooks/lila-agent-skills)
