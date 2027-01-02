@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="608" viewBox="0 0 320 608" role="img" aria-labelledby="title desc">
+  <title id="title">my-local-platform · Relay webhook delivery</title>
+  <desc id="desc">Relay records incoming events in PostgreSQL and publishes them to Kafka. A consumer sends signed webhooks and retries failed deliveries. Local Kubernetes workloads share services with Docker Compose.</desc>
+  <rect width="320" height="608" fill="#fff"/>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#182c43">
+    <text x="14" y="31" font-weight="bold" font-size="23">my-local-platform</text>
+    <text x="14" y="56" fill="#40546b">How Relay delivers a webhook</text>
+    <g fill="none" stroke="#49617e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M160 166v22m-6-6 6 6 6-6"/>
+      <path d="M160 265v22m-6-6 6 6 6-6"/>
+    </g>
+    <g transform="translate(10 74)">
+      <rect width="300" height="92" rx="10" fill="#edf3ff" stroke="#5478c1"/>
+      <path d="M16 22h17m-6-6 6 6-6 6m7-15h6v18h-6" fill="none" stroke="#345fa5" stroke-width="2" stroke-linejoin="round"/>
+      <text x="51" y="28" font-family="Menlo, Consolas, monospace" font-weight="bold" fill="#284f96">relay-ingest</text>
+      <text x="14" y="55">Accepts a client event and</text>
+      <text x="14" y="78">records it in PostgreSQL.</text>
+    </g>
+    <g transform="translate(10 191)">
+      <rect width="300" height="74" rx="10" fill="#fff5db" stroke="#bf8733"/>
+      <path d="M15 14h6v15h-6zM25 14h6v15h-6zM35 14h6v15h-6z" stroke="#935912" fill="none" stroke-width="1.8"/>
+      <text x="51" y="28" font-weight="bold" fill="#804c0d">Kafka</text>
+      <text x="14" y="56">Relay publishes the event here.</text>
+    </g>
+    <g transform="translate(10 290)">
+      <rect width="300" height="116" rx="10" fill="#edf3ff" stroke="#5478c1"/>
+      <path d="M20 13h-5v18h5m1-9h18m-6-6 6 6-6 6" stroke="#345fa5" fill="none" stroke-width="2" stroke-linejoin="round"/>
+      <text x="51" y="28" font-family="Menlo, Consolas, monospace" font-weight="bold" fill="#284f96">relay-deliver</text>
+      <text x="14" y="55">Reads the event from Kafka,</text>
+      <text x="14" y="78">sends a signed webhook and</text>
+      <text x="14" y="101">retries failed deliveries.</text>
+    </g>
+    <g transform="translate(10 422)">
+      <rect width="300" height="175" rx="10" fill="#f5f0ff" stroke="#7656aa"/>
+      <text x="14" y="28" font-weight="bold" fill="#674597">Local deployment</text>
+      <path d="M14 40H286" stroke="#ae99d4"/>
+      <text x="14" y="65">Relay runs in Docker Compose</text>
+      <text x="14" y="88">or Kubernetes on minikube.</text>
+      <text x="14" y="115">Argo CD deploys to minikube.</text>
+      <text x="14" y="138">KEDA scales delivery workers</text>
+      <text x="14" y="161">based on Kafka lag.</text>
+    </g>
+  </g>
+</svg>

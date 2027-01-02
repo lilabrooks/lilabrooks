@@ -6,6 +6,24 @@ remain visible in either GitHub theme. The skills map uses a terminal-style
 monospace font. The profile supplies text descriptions
 and links to each project's detailed documentation.
 
+## Responsive diagrams
+
+At viewport widths up to and including 600px, the profile uses three
+single-column SVGs. Each image links to its full-size desktop diagram.
+
+- [Relay delivery](local-platform-mobile.svg) follows an event through
+  the [webhook service](https://github.com/lilabrooks/my-local-platform#relay)
+  and summarizes local deployment.
+- [Personal Agent Skills](skills-mobile.svg) lists the same twelve tasks
+  as the [desktop map](selected-agent-skills.svg) in three stacked groups.
+- [BreedFrame](breedframe-mobile.svg) shows how Scout uses local tools and
+  text evidence to [assess a photo](https://github.com/lilabrooks/breedframe#investigate-a-photo-with-scout).
+
+When updating these diagrams, check both sides of the 600px breakpoint.
+The mobile sources point to the published files on `main`.
+
+## Desktop and earlier illustrations
+
 - [my-local-platform](my-local-platform.svg) is the earlier simplified profile
   diagram. The profile now embeds the system diagram directly from the project's
   README. This retained illustration shows the shared platform, Relay as its
@@ -13,7 +31,7 @@ and links to each project's detailed documentation.
   status follow the [project README](https://github.com/lilabrooks/my-local-platform).
   Future services reflect the owner's stated direction on 2026-09-12. The arrows
   indicate use of shared capabilities, not an event-delivery path.
-- [Personal Agent Skills](selected-agent-skills.svg) maps ten selected packages from the
+- [Personal Agent Skills](selected-agent-skills.svg) maps twelve packages from the
   [skill inventory](https://github.com/lilabrooks/lila-agent-skills#skill-inventory),
   their documented package structure, compatible hosts, and repository checks.
   The **Build & verify** group includes `first-use-test`, which checks how

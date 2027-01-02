@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1252" viewBox="0 0 320 626" role="img" aria-labelledby="title desc">
+  <title id="title">BreedFrame · Scout on your Mac</title>
+  <desc id="desc">The browser sends a photo to Scout through FastAPI. Apple Vision and four vision models inspect the image locally. Qwen3 receives text evidence. Scout applies evidence rules before showing matches or requesting another view.</desc>
+  <rect width="320" height="626" fill="#fff"/>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#192941">
+    <text x="14" y="31" font-weight="bold" font-size="23">BreedFrame</text>
+    <text x="14" y="56" fill="#40546b">How Scout checks a photo</text>
+    <g fill="none" stroke="#49617e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M160 143v22m-6-6 6 6 6-6"/>
+      <path d="M160 288v19m-6-6 6 6 6-6M154 294l6-6 6 6"/>
+      <path d="M160 496v22m-6-6 6 6 6-6"/>
+    </g>
+    <g transform="translate(10 74)">
+      <rect width="300" height="69" rx="10" fill="#f3f6fa" stroke="#9aacc1"/>
+      <g stroke="#365676" stroke-width="1.8" fill="none" stroke-linejoin="round">
+        <rect x="14" y="13" width="24" height="18" rx="3"/>
+        <path d="M14 19h24m-18 5h12"/>
+      </g>
+      <text x="50" y="28" font-weight="bold">Browser → FastAPI</text>
+      <text x="14" y="54">Your photo stays on your Mac.</text>
+    </g>
+    <g transform="translate(10 168)" fill="#fff">
+      <rect width="300" height="117" rx="10" fill="#1e2c50"/>
+      <text x="14" y="29" font-size="20" font-weight="bold">Scout</text>
+      <text x="14" y="55">Scout calls local vision tools.</text>
+      <text x="14" y="78">Qwen3 uses text evidence to</text>
+      <text x="14" y="101">choose an allowed action.</text>
+    </g>
+    <g transform="translate(10 310)">
+      <rect width="300" height="186" rx="10" fill="#e7f5f2" stroke="#46847d"/>
+      <text x="14" y="28" font-weight="bold" fill="#17635a">Local vision tools</text>
+      <path d="M14 40H286" stroke="#76afa4"/>
+      <text x="14" y="64">Apple Vision locates dogs</text>
+      <text x="14" y="85">and facial features.</text>
+      <text x="14" y="111">ViT and ResNet-50 rank breeds.</text>
+      <text x="14" y="137">SigLIP 2 checks for obstructions.</text>
+      <text x="14" y="163">RT-DETRv2 looks for other dogs.</text>
+    </g>
+    <g transform="translate(10 521)">
+      <rect width="300" height="94" rx="10" fill="#edf3ff" stroke="#5478c1"/>
+      <text x="14" y="28" font-weight="bold" fill="#284f96">Scout checks the evidence</text>
+      <text x="14" y="55">It can show possible matches,</text>
+      <text x="14" y="78">ask for another view or do both.</text>
+    </g>
+  </g>
+</svg>

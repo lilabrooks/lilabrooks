@@ -48,7 +48,10 @@ records events in PostgreSQL, publishes them to Kafka, and retries failed
 deliveries.
 
 <a href="https://github.com/lilabrooks/my-local-platform/blob/main/docs/diagrams/local-platform.svg">
-  <img src="https://raw.githubusercontent.com/lilabrooks/my-local-platform/main/docs/diagrams/local-platform.svg" width="100%" alt="Local platform architecture showing Docker Compose services, Kubernetes workloads, Argo CD, KEDA, and observability tools.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lilabrooks/lilabrooks/main/assets/local-platform-mobile.svg">
+    <img src="https://raw.githubusercontent.com/lilabrooks/my-local-platform/main/docs/diagrams/local-platform.svg" width="100%" alt="Relay records events in PostgreSQL and publishes them to Kafka for signed webhook delivery. It runs in Docker Compose or Kubernetes, where Argo CD deploys it and KEDA scales delivery workers.">
+  </picture>
 </a>
 
 *Relay runs locally. End-to-end testing on AWS is still pending.*
@@ -67,7 +70,10 @@ Before a push, the publishing skill flags suspicious filenames like `.env`
 in outgoing commits, even if a later commit deleted the file.
 
 <a href="assets/selected-agent-skills.svg">
-  <img src="assets/selected-agent-skills.svg" width="100%" alt="Twelve skills grouped by task, including defining MVP completion criteria, testing interfaces with simulated first-time users, and planning stacked pull requests. Each package includes a SKILL.md file and optional supporting files.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lilabrooks/lilabrooks/main/assets/skills-mobile.svg">
+    <img src="assets/selected-agent-skills.svg" width="100%" alt="Twelve skills grouped by task, including defining MVP completion criteria, testing interfaces with simulated first-time users, and planning stacked pull requests.">
+  </picture>
 </a>
 
 [**Browse the skill catalog**](https://lilabrooks.github.io/lila-agent-skills/) · [View the full-size skills map](assets/selected-agent-skills.svg) · [Repository](https://github.com/lilabrooks/lila-agent-skills)
@@ -97,7 +103,14 @@ models. Apple Vision locates dogs and facial features. The two breed
 classifiers run in PyTorch. SigLIP 2 checks for obstructions and
 lookalikes, and RT-DETRv2 looks for a second dog.
 
-[![Scout connects the browser and FastAPI to Qwen3 through Ollama, Apple Vision, four local vision models, and saved cases.](https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/diagrams/breedframe-architecture.svg)](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-architecture.svg)
+<p>
+<a href="https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-architecture.svg">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/lilabrooks/lilabrooks/main/assets/breedframe-mobile.svg">
+    <img src="https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/diagrams/breedframe-architecture.svg" alt="Scout receives a photo through FastAPI. Apple Vision and four local models inspect the photo. Qwen3 uses text evidence to choose an action.">
+  </picture>
+</a>
+</p>
 
 [View the full-size diagram](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-architecture.svg) · [How the models work together](https://github.com/lilabrooks/breedframe/blob/main/docs/diagrams/breedframe-inference.svg)
 
