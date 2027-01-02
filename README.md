@@ -59,10 +59,12 @@ deliveries.
 
 Guide Claude Code and OpenAI Codex with the questions you ask, the
 trade-offs you weigh, and the checks you run in your own engineering work.
-Choose a skill to plan a project, record an architecture decision, test
-real interfaces with simulated first-time users, review a repository, or
-publish code. The publishing skill tells the agent to check what’s going
-into a commit and leave unrelated edits alone.
+
+Choose a skill to plan a project, record an architecture decision, review
+a repository, or publish code. With offline replays, you can compare where
+simulated first-time users get stuck in two versions of an interface.
+Before a push, the publishing skill flags suspicious filenames like `.env`
+in outgoing commits, even if a later commit deleted the file.
 
 <a href="assets/selected-agent-skills.svg">
   <img src="assets/selected-agent-skills.svg" width="80%" alt="Ten skills for planning, research, development, testing, and Git. The first-use-test skill checks how simulated first-time users interact with a real interface. Each package includes a SKILL.md file and optional supporting files.">
