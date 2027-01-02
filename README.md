@@ -48,7 +48,7 @@ records events in PostgreSQL, publishes them to Kafka, and retries failed
 deliveries.
 
 <a href="https://github.com/lilabrooks/my-local-platform/blob/main/docs/diagrams/local-platform.svg">
-  <img src="https://raw.githubusercontent.com/lilabrooks/my-local-platform/main/docs/diagrams/local-platform.svg" width="85%" alt="Local platform architecture showing Docker Compose services, Kubernetes workloads, Argo CD, KEDA, and observability tools.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/my-local-platform/main/docs/diagrams/local-platform.svg" width="100%" alt="Local platform architecture showing Docker Compose services, Kubernetes workloads, Argo CD, KEDA, and observability tools.">
 </a>
 
 *Relay runs locally. End-to-end testing on AWS is still pending.*
@@ -67,7 +67,7 @@ Before a push, the publishing skill flags suspicious filenames like `.env`
 in outgoing commits, even if a later commit deleted the file.
 
 <a href="assets/selected-agent-skills.svg">
-  <img src="assets/selected-agent-skills.svg" width="80%" alt="Twelve skills grouped by task, including defining MVP completion criteria, testing interfaces with simulated first-time users, and planning stacked pull requests. Each package includes a SKILL.md file and optional supporting files.">
+  <img src="assets/selected-agent-skills.svg" width="100%" alt="Twelve skills grouped by task, including defining MVP completion criteria, testing interfaces with simulated first-time users, and planning stacked pull requests. Each package includes a SKILL.md file and optional supporting files.">
 </a>
 
 [**Browse the skill catalog**](https://lilabrooks.github.io/lila-agent-skills/) · [View the full-size skills map](assets/selected-agent-skills.svg) · [Repository](https://github.com/lilabrooks/lila-agent-skills)
@@ -80,7 +80,7 @@ breeds in the same dog photo. Try a tighter crop or a different camera
 angle to see how each model’s predictions and scores change.
 
 <a href="https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/scout-matches.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/screenshots/scout-matches.png" width="90%" alt="Scout suggests Beagle, Walker hound, and English foxhound for the whole photo and asks for another view of the dog.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/breedframe/main/docs/screenshots/scout-matches.png" width="100%" alt="Scout suggests Beagle, Walker hound, and English foxhound for the whole photo and asks for another view of the dog.">
 </a>
 
 Beagle photo from the [Oxford-IIIT Pet Dataset](https://www.robots.ox.ac.uk/~vgg/data/pets/) · [Screenshot credits](https://github.com/lilabrooks/breedframe/blob/main/docs/screenshots/README.md#source-photos-and-license) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
@@ -117,7 +117,7 @@ that suggests which task to review first. For an optional AI summary, you
 can send aggregate usage data to Claude CLI or Amazon Bedrock.
 
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-dashboard.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-dashboard.png" width="70%" alt="The orchard dashboard shows $495.14 in estimated API costs and $385.05 in potential savings. The local summary recommends reviewing Task 1 first.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-dashboard.png" width="100%" alt="The orchard dashboard shows $495.14 in estimated API costs and $385.05 in potential savings. The local summary recommends reviewing Task 1 first.">
 </a>
 
 *In the synthetic orchard demo, switching models could cut the frost alarm task’s estimated API cost by $155.66 at the same token and cache usage.*
@@ -128,14 +128,14 @@ can send aggregate usage data to Claude CLI or Amazon Bedrock.
 <summary>View the task comparison, project picker and sample AI summary</summary>
 
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-review-queue-detail.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-review-queue-detail.png" width="44%" alt="The frost alarm task’s 72 calls cost an estimated $179.23 at Opus 4.1 rates and $23.57 at Sonnet 5.5 rates.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-review-queue-detail.png" width="49%" alt="The frost alarm task’s 72 calls cost an estimated $179.23 at Opus 4.1 rates and $23.57 at Sonnet 5.5 rates.">
 </a>
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-projects.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-projects.png" width="44%" alt="In a separate example, the project picker shows atlas and plugin selected across 7 directories.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-projects.png" width="49%" alt="In a separate example, the project picker shows atlas and plugin selected across 7 directories.">
 </a>
 
 <a href="https://github.com/lilabrooks/claude-code-monitor/blob/main/docs/images/demo-ai-summary.png">
-  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-ai-summary.png" width="89%" alt="The sample AI summary attributes 49% of February’s tokens to exploration. The dashboard recommends reviewing Task 16 for $97.72 in potential API savings.">
+  <img src="https://raw.githubusercontent.com/lilabrooks/claude-code-monitor/main/docs/images/demo-ai-summary.png" width="100%" alt="The sample AI summary attributes 49% of February’s tokens to exploration. The dashboard recommends reviewing Task 16 for $97.72 in potential API savings.">
 </a>
 
 </details>
